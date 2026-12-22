@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
-  "commit": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
-  "commit_date": "2026-12-15T14:31:35+08:00",
+  "commit": "444b81d177284fd763db28c91db8f297952b0915",
+  "commit_date": "2026-12-21T16:44:29+08:00",
   "claude_skills": 88,
   "codex_skills": 88
 }
